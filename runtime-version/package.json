@@ -14,10 +14,10 @@
   "author": "AMPHTML Team",
   "license": "Apache-2.0",
   "dependencies": {
-    "axios": "^0.17.1"
+    "axios": "^0.30.2"
   },
   "devDependencies": {
-    "eslint": "^3.0.1",
+    "eslint": "^9.36.0",
     "eslint-config-google": "^0.6.0",
     "jasmine": "^2.8.0",
     "jasmine-spec-reporter": "^4.2.1"
